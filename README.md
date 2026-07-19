@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# EstateHub
 
-# Run and deploy your AI Studio app
+EstateHub is a modern real estate web application built using React and Firebase.
 
-This contains everything you need to run your app locally.
+## Features
+- Property Listings
+- Buy & Rent Properties
+- Agent Dashboard
+- Admin Dashboard
+- User Authentication
+- Firebase Firestore
+- Firebase Storage
 
-View your app in AI Studio: https://ai.studio/apps/c47cc3ea-f70c-4881-9fa1-4c3569dedc21
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+- React
+- Firebase
+- Tailwind CSS
+- JavaScript

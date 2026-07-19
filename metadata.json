@@ -1,0 +1,6 @@
+{
+  "name": "EstateHub",
+  "description": "A modern, premium real estate property listing website with comprehensive searches, filters, interactive property details, and dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
